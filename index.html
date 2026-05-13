@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Smart CGPA Calculator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1>Smart CGPA Calculator</h1>
+
+    <div class="card">
+      <input type="text" id="subject" placeholder="Subject Name">
+
+      <input type="number" id="grade" placeholder="Grade Point">
+
+      <input type="number" id="credit" placeholder="Credits">
+
+      <button onclick="addSubject()">Add Subject</button>
+    </div>
+
+    <div class="result" id="result">
+      <h2>CGPA: 0.00</h2>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
